@@ -107,7 +107,7 @@
 	<assets path="assets/fonts" embed='true'/>
 	<!-- _______________________________ Libraries ______________________________ -->
 
-	<haxelib name="flixel" />
+	findstr /i "FlxSound" source\Alphabet.hx
 	<haxedev set='webgl' />
 
 	<!--In case you want to use the addons package-->
@@ -120,8 +120,7 @@
 	<haxelib name="faxe" if='switch'/>
 	<haxelib name="discord_rpc" if="desktop"/>
 	<haxelib name="actuate" />
-	<haxelib name="extension-webm"/>
-
+	<!-- <haxelib name="extension-webm"/> -->
 	<!-- <haxelib name="markdown" /> -->
 	<!-- <haxelib name="HtmlParser" /> -->
 
