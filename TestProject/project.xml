@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	
+	<meta title="TestProject" package="com.sample.testproject" version="1.0.0" company="Company Name" />
+	<app main="Main" path="Export" file="TestProject" />
+	
+	<source path="Source" />
+	
+	<haxelib name="lime" />
+	
+	<assets path="Assets" rename="assets" />
+	
+</project>
