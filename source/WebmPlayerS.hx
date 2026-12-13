@@ -4,7 +4,7 @@ package;
 import haxe.crypto.Md5;
 import openfl.utils.Assets;
 import webm.*;
-import flixel.system.FlxSound;
+import flixel.sound.FlxSound;
 import flixel.FlxCamera;
 import openfl.Assets;
 import openfl.media.Sound;
