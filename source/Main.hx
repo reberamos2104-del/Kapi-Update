@@ -74,7 +74,7 @@ class Main extends Sprite
 
 		ClientPrefs.startControls();
 		
-		addChild(new FlxGame(gameWidth, gameHeight, initialState, zoom, Std.int(framerate), Std.int(framerate), skipSplash, startFullscreen));
+		addChild(new FlxGame(gameWidth, gameHeight, initialState, zoom, 60, 60, skipSplash, startFullscreen));
 
 		fpsVar = new FPS(10, 3, 0xFFFFFF);
 		addChild(fpsVar);
